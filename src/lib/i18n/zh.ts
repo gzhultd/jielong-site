@@ -4,13 +4,13 @@ export const zh: Dict = {
   htmlLang: "zh-CN",
   meta: {
     home: {
-      title: "接龙 Jielong — 新西兰商家的批量团购接龙平台",
+      title: "接龙 Jielong — 新西兰商家的社群接龙平台",
       description:
-        "新西兰社群，就用新接龙。发布接龙，从微信群收集订单，统一备货，再配送或在自提点发放——专为新西兰商家打造。",
+        "新西兰社群，就用新接龙。发布接龙，从微信群收集订单，统一备货，再配送或在自提点发放——专为新西兰商家打造，社群接龙、团购都适用。",
     },
     pricing: {
       title: "价格 — 接龙 Jielong",
-      description: "Jielong 接龙的透明定价。免费开始，随团购规模增长再升级。",
+      description: "Jielong 接龙的透明定价。免费开始，随接龙规模增长再升级。",
     },
   },
   logo: { edition: "新西兰版" },
@@ -29,10 +29,10 @@ export const zh: Dict = {
     switchAria: "Switch to English",
   },
   hero: {
-    badge: "专为新西兰社群团购打造",
+    badge: "专为新西兰社群接龙打造",
     titleLine1: "发布接龙，集中收单。",
     titleLine2: "截单备货，统一交付。",
-    body: "Jielong（接龙）让新西兰商家的社群团购更简单。发布限时接龙，买家在线下单并完成付款；截单后统一备货、统一交付，从发布到交付，一条接龙轻松搞定。",
+    body: "Jielong（接龙）让新西兰商家的社群接单更简单。发布限时接龙，买家在线下单并完成付款；截单后统一备货、统一交付，从发布到交付，一条接龙轻松搞定。",
     startFree: "免费开始",
     viewPricing: "查看价格",
     note: "免费开始 · 无需绑定银行卡 · 银行转账或 Online EFTPOS",
@@ -78,7 +78,7 @@ export const zh: Dict = {
   },
   share: {
     title: "分享链接和二维码，直达微信群",
-    body: "社群团购本来就发生在微信群里。Jielong 不改变你的销售方式，只是让接龙更简单。",
+    body: "接龙本来就发生在微信群里。Jielong 不改变你的销售方式，只是让它更简单。",
     points: [
       "自动生成接龙链接和二维码",
       "微信内直接打开，无需安装 App",
@@ -91,7 +91,7 @@ export const zh: Dict = {
   },
   features: {
     title: "接龙所需的一切",
-    body: "从发布接龙、收集订单，到备货、收款和交付，Jielong 围绕社群团购的真实运作方式而设计。",
+    body: "从发布接龙、收集订单，到备货、收款和交付，Jielong 围绕社群接龙的真实运作方式而设计。",
     items: [
       {
         title: "接龙编辑器",
@@ -257,7 +257,7 @@ export const zh: Dict = {
       {
         id: "growth",
         name: "Growth",
-        tagline: "适合每周开团的商家",
+        tagline: "适合每周开接龙的商家",
         monthlyPrice: 79,
         yearlyPrice: 63,
         highlighted: true,
