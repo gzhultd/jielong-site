@@ -4,14 +4,14 @@ export const en: Dict = {
   htmlLang: "en",
   meta: {
     home: {
-      title: "接龙 Jielong — Batch Group-Buy Ordering for NZ Merchants",
+      title: "接龙 Jielong — Group Ordering for NZ Merchants",
       description:
-        "新西兰社群，就用新接龙. Publish a 接龙 campaign, collect orders from your WeChat group, batch-produce, then deliver or hand out at pickup — built for New Zealand merchants.",
+        "新西兰社群，就用新接龙. Open a group order, collect orders from your WeChat group, prepare everything in one batch, then deliver or hand out at pickup. Group order and group buy software built for New Zealand merchants.",
     },
     pricing: {
       title: "Pricing — 接龙 Jielong",
       description:
-        "Simple, transparent pricing for Jielong batch commerce campaigns. Start free, upgrade as your group-buy grows.",
+        "Simple, transparent pricing for running group orders on Jielong. Start free, upgrade as your orders grow.",
     },
   },
   logo: { edition: "NZ Edition" },
@@ -30,22 +30,22 @@ export const en: Dict = {
     switchAria: "切换到中文",
   },
   hero: {
-    badge: "Built for the NZ group-buy community",
-    titleLine1: "Publish a campaign. Collect orders.",
-    titleLine2: "Batch-produce with confidence.",
-    body: "Jielong (接龙) is a batch commerce platform for New Zealand merchants — publish a limited-time ordering window, let shoppers commit and pay by bank transfer or Online EFTPOS, then produce and fulfil every order together.",
+    badge: "Built for NZ community group orders",
+    titleLine1: "Take orders together.",
+    titleLine2: "Prepare them once.",
+    body: "Jielong (接龙) is a group ordering platform for New Zealand merchants. Open a group order, let customers order and pay individually before the cut-off, then prepare and fulfil everything together.",
     startFree: "Start free",
     viewPricing: "View pricing",
     note: "Free to start · No card required · Bank transfer or Online EFTPOS",
-    alt: "The Jielong homepage on a phone — live campaigns, deadlines, and past campaigns",
+    alt: "The Jielong homepage on a phone — live group orders, deadlines, and past group orders",
   },
   howItWorks: {
-    title: "How a 接龙 campaign works",
+    title: "How a group order works",
     subtitle: "Four steps from opening a window to handing over the last order.",
     stepLabel: "Step {n}",
     steps: [
       {
-        title: "Publish a campaign",
+        title: "Open a group order",
         description:
           "Set up everything in one place: details and photos, products, promotions, pickup points and delivery zones — then set an order deadline.",
         icon: "CalendarClock",
@@ -53,7 +53,7 @@ export const en: Dict = {
       {
         title: "Collect orders",
         description:
-          "Share one link or QR code. Shoppers order within the window, choose pickup or delivery, and pay by bank transfer or Online EFTPOS — no guesswork on quantities.",
+          "Share one link or QR code. Customers order within the window, choose pickup or delivery, and pay by bank transfer or Online EFTPOS — no guesswork on quantities.",
         icon: "Users",
       },
       {
@@ -65,16 +65,16 @@ export const en: Dict = {
       {
         title: "Pick up or deliver",
         description:
-          "Set multiple pickup points and delivery zones with their own time windows. Shoppers see exactly where and when, and get an SMS when their order is ready.",
+          "Set multiple pickup points and delivery zones with their own time windows. Customers see exactly where and when, and get an SMS when their order is ready.",
         icon: "Truck",
       },
     ],
   },
   showcase: {
     title: "See it in action",
-    body: "The actual shopper view — real campaigns, real products, running on Jielong today.",
+    body: "The actual customer view — real group orders, real products, running on Jielong today.",
     altCampaign:
-      "Shopper view of a 接龙 campaign, showing the title, deadline, and menu",
+      "Customer view of a group order, showing the title, deadline, and menu",
     altProducts:
       "Product listing with photos, pricing, discounts, and a quantity stepper",
     altGuide:
@@ -82,32 +82,32 @@ export const en: Dict = {
   },
   share: {
     title: "Share a link and a QR code, straight to WeChat",
-    body: "Most 接龙 campaigns already live and die in a WeChat group. Jielong is built around that, not against it.",
+    body: "Most group orders already live and die in a WeChat group. Jielong is built around that, not against it.",
     points: [
-      "Publish a campaign and Jielong generates a link and a QR code for it automatically.",
+      "Publish a group order and Jielong generates a link and a QR code for it automatically.",
       "Post either one straight into your WeChat group — no separate app or channel to manage.",
-      "Shoppers tap the link or scan the code and land directly on the ordering page.",
+      "Customers tap the link or scan the code and land directly on the ordering page.",
       "It opens right inside WeChat's built-in browser — nothing to install, nothing to switch apps for.",
-      "Shoppers log in with their current WeChat account and place orders right away — no sign-up needed.",
+      "Customers log in with their current WeChat account and place orders right away — no sign-up needed.",
     ],
     badgeQr: "Auto-generated QR code",
     badgeNoInstall: "No app install",
-    alt: "Jielong's share screen — a generated QR code and WeChat-ready share text for a campaign",
+    alt: "Jielong's share screen — a generated QR code and WeChat-ready share text for a group order",
   },
   features: {
-    title: "Everything a batch campaign needs",
-    body: "From the campaign builder to the production sheet, built around how group-buy actually runs.",
+    title: "Everything you need to run a group order",
+    body: "From the group order builder to the production summary, built around how group orders actually run.",
     items: [
       {
-        title: "Campaign builder",
+        title: "Group order builder",
         description:
-          "Rich-text editor for campaign details with inline images, save-as-draft, and a true shopper preview before you publish.",
+          "Rich-text editor for group order details with inline images, save-as-draft, and a true customer preview before you publish.",
         icon: "FileEdit",
       },
       {
-        title: "Product catalog",
+        title: "Product catalogue",
         description:
-          "Keep a reusable catalog with pricing, stock, and categories, or add one-off products straight on the campaign page.",
+          "Keep a reusable catalogue with pricing, stock, and categories, or add one-off products straight on the group order page.",
         icon: "Package",
       },
       {
@@ -125,45 +125,45 @@ export const en: Dict = {
       {
         title: "Bank transfer & Online EFTPOS",
         description:
-          "Shoppers pay by direct bank transfer with a screenshot as proof, or — on the Pro plan — approve an Online EFTPOS payment in their own banking app and have it confirmed automatically. No card fees either way.",
+          "Customers pay by direct bank transfer with a screenshot as proof, or — on the Pro plan — approve an Online EFTPOS payment in their own banking app and have it confirmed automatically. No card fees either way.",
         icon: "Landmark",
       },
       {
         title: "Built for sharing",
         description:
-          "Every campaign gets a link and QR code, with an editable WeChat-ready share text and a custom share card. Shoppers tap straight through to ordering inside WeChat, no app install.",
+          "Every group order gets a link and QR code, with an editable WeChat-ready share text and a custom share card. Customers tap straight through to ordering inside WeChat, no app install.",
         icon: "Share2",
       },
       {
         title: "Bundles & promotions",
         description:
-          "Sell gift boxes with per-box flavour choice or blind boxes, stack multi-buy discounts, pin hero items to the top, and run Xiaohongshu promos with a shopper screenshot.",
+          "Sell gift boxes with per-box flavour choice or blind boxes, stack multi-buy discounts, pin hero items to the top, and run Xiaohongshu promos with a customer screenshot.",
         icon: "Gift",
       },
       {
         title: "Merchant dashboard",
         description:
-          "Income trend charts, per-pickup-point stats, popular products, and order filters with CSV export — plus a public merchant homepage showing your recent 接龙.",
+          "Income trend charts, per-pickup-point stats, popular products, and order filters with CSV export — plus a public merchant homepage showing your recent group orders.",
         icon: "LineChart",
       },
       {
-        title: "Shopper-friendly ordering",
+        title: "Easy ordering for customers",
         description:
-          "Live countdown, remaining-stock counts, a cart preview, a numbered 接龙 order list for social proof, and a personal 我的接龙 page with frequently bought items.",
+          "Live countdown, remaining-stock counts, a cart preview, a numbered Jielong order list for social proof, and a personal My Jielong page with frequently bought items.",
         icon: "ShoppingBasket",
       },
     ],
   },
   comparison: {
-    heading: "Batching, not just pre-ordering",
-    body: "Generic pre-order and pickup tools take orders as they come and expect you to prepare on demand. Jielong is built around a different model: everyone orders inside one time-boxed window, and only once it closes do you know the full picture — so you produce once, for everyone, instead of one order at a time.",
-    colGeneric: "Generic preorder tools",
+    heading: "More than pre-orders. Built for batching.",
+    body: "Most pre-order tools handle orders one at a time. Jielong brings everyone into one time-limited ordering window. When it closes, you know exactly what to prepare and where it needs to go — so you can produce once and fulfil everyone together.",
+    colGeneric: "Generic pre-order tools",
     colJielong: "Jielong",
     rows: [
       {
         label: "Ordering model",
         generic: "Order anytime, fulfilled as it comes in",
-        jielong: "Time-boxed window, fulfilled as one batch",
+        jielong: "Time-limited window, fulfilled as one batch",
       },
       {
         label: "Production planning",
@@ -187,34 +187,34 @@ export const en: Dict = {
     title: "Frequently asked questions",
     items: [
       {
-        question: "What happens if a campaign doesn't hit my minimum quantity?",
+        question: "What happens if a group order doesn't hit my minimum quantity?",
         answer:
           "You're always in control — nothing produces automatically. Review the order summary when the window closes, and either fulfil, extend the window, or cancel and refund affected orders.",
       },
       {
         question: "How does payment work?",
         answer:
-          "By default shoppers pay by direct bank transfer to your account — the payment page shows your details with copy buttons — and upload a screenshot as proof, which you confirm in the order list. Online EFTPOS is available on the Pro plan: shoppers approve the payment in their own banking app and the order is marked paid automatically. Either way no card details are stored and there are no card-processing fees.",
+          "By default customers pay by direct bank transfer to your account — the payment page shows your details with copy buttons — and upload a screenshot as proof, which you confirm in the order list. Online EFTPOS is available on the Pro plan: customers approve the payment in their own banking app and the order is marked paid automatically. Either way no card details are stored and there are no card-processing fees.",
       },
       {
-        question: "Can I run more than one campaign at a time?",
+        question: "Can I run more than one group order at a time?",
         answer:
-          "Yes. Each campaign has its own window, products, and pickup points, so you can run several in parallel — for example a weekly staple alongside a one-off seasonal batch.",
+          "Yes. Each group order has its own window, products, and pickup points, so you can run several in parallel — for example a weekly staple alongside a one-off seasonal batch.",
       },
       {
-        question: "What if a shopper misses the deadline?",
+        question: "What if a customer misses the deadline?",
         answer:
-          "You can reopen an ended 接龙 for late orders within 2 days, or end an ongoing one early whenever you like. Shoppers who reopen the link are reminded of any unpaid orders.",
+          "You can reopen an ended group order for late orders within 2 days, or end an ongoing one early whenever you like. Customers who reopen the link are reminded of any unpaid orders.",
       },
       {
-        question: "Can shoppers order more than once on the same campaign?",
+        question: "Can customers order more than once in the same group order?",
         answer:
-          "Yes — a shopper can place multiple orders on one campaign, and your production summary aggregates across all of them per product.",
+          "Yes — a customer can place multiple orders in one group order, and your production summary aggregates across all of them per product.",
       },
       {
         question: "Do I need a website or app of my own?",
         answer:
-          "No. You publish a campaign and share one link — it opens directly in a browser, including inside WeChat and WhatsApp webviews, with no app install required for shoppers.",
+          "No. You publish a group order and share one link — it opens directly in a browser, including inside WeChat and WhatsApp webviews, with no app install required for customers.",
       },
       {
         question: "Can I change plans later?",
@@ -229,14 +229,14 @@ export const en: Dict = {
     ],
   },
   cta: {
-    title: "Run your first 接龙 for free",
-    body: "Publish a campaign in minutes. No card required to start.",
+    title: "Run your first group order for free",
+    body: "Open a group order in minutes. No card required to start.",
     startFree: "Start free",
     viewPricing: "View pricing",
   },
   pricing: {
-    title: "Choose the plan that fits your campaigns",
-    body: "Every plan includes bank-transfer payments, the campaign builder, and the production summary. Upgrade as you run more campaigns.",
+    title: "Choose the plan that fits your group orders",
+    body: "Every plan includes bank-transfer payments, the group order builder, and the production summary. Upgrade as you run more group orders.",
     monthly: "Monthly",
     yearly: "Yearly",
     save: "Save 20%",
@@ -247,15 +247,15 @@ export const en: Dict = {
       {
         id: "starter",
         name: "Starter",
-        tagline: "For your first few campaigns",
+        tagline: "For your first few group orders",
         monthlyPrice: 0,
         yearlyPrice: 0,
         cta: "Start free",
         features: [
-          "Up to 3 campaigns / month",
-          "Up to 10 orders per campaign",
+          "Up to 3 group orders / month",
+          "Up to 10 customer orders per group order",
           "1 pickup point",
-          "Product catalog & rich-text editor",
+          "Product catalogue & rich-text editor",
           "Bank-transfer payments with proof upload",
           "Email support",
         ],
@@ -263,16 +263,16 @@ export const en: Dict = {
       {
         id: "growth",
         name: "Growth",
-        tagline: "For merchants running weekly campaigns",
+        tagline: "For merchants running weekly group orders",
         monthlyPrice: 79,
         yearlyPrice: 63,
         highlighted: true,
         cta: "Choose Growth",
         features: [
-          "Unlimited campaigns & orders",
+          "Unlimited group orders & customer orders",
           "Unlimited pickup points & time slots",
           "Delivery zones with minimum-order rules",
-          "Draft, preview & duplicate campaigns",
+          "Draft, preview & duplicate group orders",
           "Order & production summary exports",
           "SMS notifications for pickup & delivery arrival",
           "Priority email & chat support",
@@ -311,13 +311,13 @@ export const en: Dict = {
           name: "Custom domain",
           price: "$249 one-time",
           description:
-            "Point your own domain (e.g. order.yourbrand.co.nz) at your Jielong campaigns.",
+            "Point your own domain (e.g. order.yourbrand.co.nz) at your Jielong group orders.",
         },
         {
           name: "Branded share cards",
           price: "$149 one-time",
           description:
-            "Your logo and colours on the link preview shoppers see in WeChat and WhatsApp.",
+            "Your logo and colours on the link preview customers see in WeChat and WhatsApp.",
         },
         {
           name: "Extra staff seats",
@@ -329,7 +329,7 @@ export const en: Dict = {
   },
   footer: {
     tagline:
-      "Batch commerce for New Zealand merchants — publish a campaign, collect orders, produce once, deliver together.",
+      "Group ordering for New Zealand merchants — open a group order, collect orders, prepare once, deliver together.",
     columns: [
       {
         heading: "Product",
