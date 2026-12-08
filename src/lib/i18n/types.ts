@@ -39,6 +39,7 @@ export type Dict = {
     viewPricing: string;
     note: string;
     alt: string;
+    altPhone: string;
   };
   howItWorks: {
     title: string;
@@ -49,19 +50,14 @@ export type Dict = {
   showcase: {
     title: string;
     body: string;
-    altCampaign: string;
-    altProducts: string;
-    altGuide: string;
-  };
-  share: {
-    title: string;
-    body: string;
-    points: string[];
-    // Optional one-line flow shown under the bullets (e.g. "A → B → C").
-    flow?: string;
-    badgeQr: string;
-    badgeNoInstall: string;
-    alt: string;
+    merchantHeading: string;
+    merchantBody: string;
+    // Order matches the screenshots in product-showcase.tsx: summary, orders, editor, products.
+    merchantShots: { caption: string; alt: string }[];
+    buyerHeading: string;
+    buyerBody: string;
+    // Order matches product-showcase.tsx: campaign, cart, checkout, pay.
+    buyerShots: { caption: string; alt: string }[];
   };
   features: {
     title: string;
