@@ -37,7 +37,8 @@ export const en: Dict = {
     startFree: "Start free",
     viewPricing: "View pricing",
     note: "Free to start · No card required · Bank transfer or Online EFTPOS",
-    alt: "The Jielong homepage on a phone — live group orders, deadlines, and past group orders",
+    alt: "The Jielong merchant dashboard — pending orders, total revenue, and a trend of recent group orders",
+    altPhone: "A customer picking products on a phone, with the cart showing the item count and discount",
   },
   howItWorks: {
     title: "How a group order works",
@@ -72,27 +73,48 @@ export const en: Dict = {
   },
   showcase: {
     title: "See it in action",
-    body: "The actual customer view — real group orders, real products, running on Jielong today.",
-    altCampaign:
-      "Customer view of a group order, showing the title, deadline, and menu",
-    altProducts:
-      "Product listing with photos, pricing, discounts, and a quantity stepper",
-    altGuide:
-      "The Jielong participation guide, explaining how to order inside WeChat",
-  },
-  share: {
-    title: "Share a link and a QR code, straight to WeChat",
-    body: "Most group orders already live and die in a WeChat group. Jielong is built around that, not against it.",
-    points: [
-      "Publish a group order and Jielong generates a link and a QR code for it automatically.",
-      "Post either one straight into your WeChat group — no separate app or channel to manage.",
-      "Customers tap the link or scan the code and land directly on the ordering page.",
-      "It opens right inside WeChat's built-in browser — nothing to install, nothing to switch apps for.",
-      "Customers log in with their current WeChat account and place orders right away — no sign-up needed.",
+    body: "The real merchant console and customer ordering pages. The product interface is in Chinese.",
+    merchantHeading: "For merchants: prepare, collect, and manage in one place",
+    merchantBody:
+      "When the window closes, quantities, orders, and payment status are already summarised.",
+    merchantShots: [
+      {
+        caption: "Order summary: totals per pickup point and per product",
+        alt: "Merchant console order summary, with order counts and totals per pickup point and the quantity of each product",
+      },
+      {
+        caption: "Orders: confirm payment, filter, print",
+        alt: "Merchant console order list showing customer, products, pickup point, amount, and payment status",
+      },
+      {
+        caption: "Editor: rich text, photos, products, and discounts",
+        alt: "Merchant console group order editor with a title, a rich-text description, and start and end times",
+      },
+      {
+        caption: "Catalogue: reusable products with prices and photos",
+        alt: "Merchant console product catalogue listing products with photos and prices, grouped by category",
+      },
     ],
-    badgeQr: "Auto-generated QR code",
-    badgeNoInstall: "No app install",
-    alt: "Jielong's share screen — a generated QR code and WeChat-ready share text for a group order",
+    buyerHeading: "For customers: open the link in WeChat and order",
+    buyerBody: "No app to install, no login to browse — customers sign in with WeChat when they order.",
+    buyerShots: [
+      {
+        caption: "The group order page: countdown and menu",
+        alt: "Customer view of a group order with the title, countdown to the deadline, product strip, and description",
+      },
+      {
+        caption: "Pick products: stock and discounts at a glance",
+        alt: "Customer choosing products, with remaining stock, a promotion, and the cart total",
+      },
+      {
+        caption: "Confirm: choose pickup or delivery",
+        alt: "Customer checkout page with the item list, discount, and pickup point selection",
+      },
+      {
+        caption: "Pay by bank transfer and upload a screenshot",
+        alt: "Customer payment page with the amount due, the merchant's bank details, and a screenshot upload",
+      },
+    ],
   },
   features: {
     title: "Everything you need to run a group order",
@@ -131,7 +153,7 @@ export const en: Dict = {
       {
         title: "Built for sharing",
         description:
-          "Every group order gets a link and QR code, with an editable WeChat-ready share text and a custom share card. Customers tap straight through to ordering inside WeChat, no app install.",
+          "Every group order gets a link and QR code you can post straight into your WeChat group, with an editable share text and a custom share card. Customers open it inside WeChat and sign in with one tap — no sign-up, no app install.",
         icon: "Share2",
       },
       {

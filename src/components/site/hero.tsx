@@ -3,6 +3,7 @@ import { ArrowRight } from "lucide-react";
 
 import { buttonVariants } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
+import { BrowserFrame } from "@/components/site/browser-frame";
 import { ScreenshotFrame } from "@/components/site/screenshot-frame";
 import { getDict, localePath, type Locale } from "@/lib/i18n";
 import { cn } from "@/lib/utils";
@@ -60,13 +61,21 @@ export function Hero({ lang }: { lang: Locale }) {
           </p>
         </div>
 
-        <div className="relative mx-auto w-full max-w-[240px] lg:max-w-[260px]">
-          <ScreenshotFrame
-            src="/screenshots/home-view.jpg"
+        <div className="relative mx-auto w-full max-w-xl pb-10 pr-4 lg:max-w-none">
+          <BrowserFrame
+            src="/screenshots/merchant-dashboard.jpg"
             alt={hero.alt}
+            width={1600}
+            height={1200}
+            className="shadow-2xl"
+            priority
+          />
+          <ScreenshotFrame
+            src="/screenshots/buyer-cart.jpg"
+            alt={hero.altPhone}
             width={780}
             height={1688}
-            className="rotate-1 shadow-2xl"
+            className="absolute right-0 bottom-0 w-[28%] rotate-2 shadow-2xl"
             priority
           />
         </div>

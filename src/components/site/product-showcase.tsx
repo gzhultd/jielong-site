@@ -1,5 +1,19 @@
+import { BrowserFrame } from "@/components/site/browser-frame";
 import { ScreenshotFrame } from "@/components/site/screenshot-frame";
 import { getDict, type Locale } from "@/lib/i18n";
+
+const merchantSrc = [
+  "/screenshots/merchant-summary.jpg",
+  "/screenshots/merchant-orders.jpg",
+  "/screenshots/merchant-editor.jpg",
+  "/screenshots/merchant-products.jpg",
+];
+const buyerSrc = [
+  "/screenshots/buyer-campaign.jpg",
+  "/screenshots/buyer-cart.jpg",
+  "/screenshots/buyer-checkout.jpg",
+  "/screenshots/buyer-pay.jpg",
+];
 
 export function ProductShowcase({ lang }: { lang: Locale }) {
   const { showcase } = getDict(lang);
@@ -10,33 +24,41 @@ export function ProductShowcase({ lang }: { lang: Locale }) {
           <h2 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             {showcase.title}
           </h2>
-          <p className="mt-4 text-lg text-slate-700">
-            {showcase.body}
-          </p>
+          <p className="mt-4 text-lg text-slate-700">{showcase.body}</p>
         </div>
 
-        <div className="mx-auto mt-14 grid max-w-3xl gap-8 sm:grid-cols-3 sm:items-start">
-          <ScreenshotFrame
-            src="/screenshots/campaign-view.jpg"
-            alt={showcase.altCampaign}
-            width={780}
-            height={1688}
-            className="mx-auto w-full max-w-[220px] -rotate-1"
-          />
-          <ScreenshotFrame
-            src="/screenshots/product-list.jpg"
-            alt={showcase.altProducts}
-            width={780}
-            height={1688}
-            className="mx-auto w-full max-w-[220px] rotate-1 sm:mt-10"
-          />
-          <ScreenshotFrame
-            src="/screenshots/guide-view.jpg"
-            alt={showcase.altGuide}
-            width={780}
-            height={1688}
-            className="mx-auto w-full max-w-[220px] -rotate-1 sm:mt-4"
-          />
+        <div className="mt-14">
+          <h3 className="text-xl font-semibold text-slate-950">{showcase.merchantHeading}</h3>
+          <p className="mt-2 max-w-2xl text-slate-700">{showcase.merchantBody}</p>
+          <div className="mt-8 grid gap-10 md:grid-cols-2">
+            {showcase.merchantShots.map((shot, i) => (
+              <figure key={merchantSrc[i]}>
+                <BrowserFrame src={merchantSrc[i]} alt={shot.alt} width={1600} height={1200} />
+                <figcaption className="mt-3 text-sm text-slate-700">{shot.caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-20">
+          <h3 className="text-xl font-semibold text-slate-950">{showcase.buyerHeading}</h3>
+          <p className="mt-2 max-w-2xl text-slate-700">{showcase.buyerBody}</p>
+          <div className="mt-8 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+            {showcase.buyerShots.map((shot, i) => (
+              <figure key={buyerSrc[i]}>
+                <ScreenshotFrame
+                  src={buyerSrc[i]}
+                  alt={shot.alt}
+                  width={780}
+                  height={1688}
+                  className="mx-auto w-full max-w-[220px]"
+                />
+                <figcaption className="mx-auto mt-3 max-w-[220px] text-center text-sm text-slate-700">
+                  {shot.caption}
+                </figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
       </div>
     </section>
